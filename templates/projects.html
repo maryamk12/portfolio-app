@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+  <h1>My projects</h1>
+  <ul>
+    {% for p in projects %}
+      <li><strong>{{ p.title }}</strong><br>{{ p.about }}</li>
+    {% endfor %}
+  </ul>
+{% endblock %}
